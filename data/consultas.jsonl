@@ -1,0 +1,20 @@
+{"id": "q01", "text": "Me llegó un aviso de contracargo por una venta de $45.000 del martes. ¿Qué tengo que mandar?", "category": "contracargo", "urgency": "alta"}
+{"id": "q02", "text": "Un cliente dice que no reconoce la compra que hizo en mi local. ¿Me van a sacar la plata?", "category": "contracargo", "urgency": "alta"}
+{"id": "q03", "text": "¿Cuántos días tengo para responder un desconocimiento de compra?", "category": "contracargo", "urgency": "media"}
+{"id": "q04", "text": "Vendí el viernes con débito y todavía no tengo la plata en la cuenta, hoy es miércoles.", "category": "liquidacion_demorada", "urgency": "alta"}
+{"id": "q05", "text": "¿En cuántos días se acreditan las ventas con crédito en 1 pago?", "category": "liquidacion_demorada", "urgency": "baja"}
+{"id": "q06", "text": "La liquidación de ayer vino con menos plata de lo que vendí y no entiendo por qué.", "category": "comisiones", "urgency": "media"}
+{"id": "q07", "text": "El posnet no lee ninguna tarjeta desde esta mañana y tengo el local lleno.", "category": "falla_pos", "urgency": "alta"}
+{"id": "q08", "text": "La app de cobro con el celular se cierra cuando acerco la tarjeta.", "category": "falla_pos", "urgency": "alta"}
+{"id": "q09", "text": "El equipo no imprime el ticket pero la venta se aprueba igual.", "category": "falla_pos", "urgency": "media"}
+{"id": "q10", "text": "¿El lector funciona con tarjetas de otros países?", "category": "falla_pos", "urgency": "baja"}
+{"id": "q11", "text": "¿Qué arancel me cobran por ventas con QR?", "category": "comisiones", "urgency": "baja"}
+{"id": "q12", "text": "Me están reteniendo ingresos brutos y estoy exento, ¿cómo lo corrijo?", "category": "comisiones", "urgency": "media"}
+{"id": "q13", "text": "Quiero cambiar la cuenta bancaria donde me depositan.", "category": "cuenta", "urgency": "media"}
+{"id": "q14", "text": "No puedo entrar al panel, me dice usuario bloqueado.", "category": "cuenta", "urgency": "media"}
+{"id": "q15", "text": "¿Cómo doy de alta a un empleado para que cobre con su celular?", "category": "cuenta", "urgency": "baja"}
+{"id": "q16", "text": "Quiero dar de baja el servicio, cerramos el local.", "category": "cuenta", "urgency": "baja"}
+{"id": "q17", "text": "¿Tienen descuentos para comercios nuevos en diciembre?", "category": "otro", "urgency": "baja"}
+{"id": "q18", "text": "Necesito una factura de las comisiones del mes pasado para mi contador.", "category": "comisiones", "urgency": "baja"}
+{"id": "q19", "text": "Me cobraron dos veces la misma venta a un cliente y me reclama a mí.", "category": "contracargo", "urgency": "alta"}
+{"id": "q20", "text": "hola buenas tardes queria saber si puedo cobrar en cuotas sin interes con el equipo", "category": "otro", "urgency": "baja"}
