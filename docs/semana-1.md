@@ -2,10 +2,10 @@
 
 Meta: entender cada línea de este repo y poder modificarlo sin ayuda. Unas 8 horas.
 
-- [ ] Instalar uv y correr `uv sync`, `uv run pytest`, `uv run ruff check .` y `uv run mypy src` sin errores
-- [ ] Leer `docs/python-para-devs-ts.md` completo
-- [ ] Leer del tutorial oficial los capítulos 3, 4, 5, 6, 8 y 9 (salteando lo obvio)
-- [ ] Leer `src/cobros_assistant/` archivo por archivo y anotar cada cosa que no entiendas
+- [x] Instalar uv y correr `uv sync`, `uv run pytest`, `uv run ruff check .` y `uv run mypy src` sin errores
+- [x] Leer `docs/python-para-devs-ts.md` completo
+- [x] Leer del tutorial oficial los capítulos 3, 4, 5, 6, 8 y 9 (salteando lo obvio)
+- [x] Leer `src/cobros_assistant/` archivo por archivo y anotar cada cosa que no entiendas
 - [ ] Crear tu API key personal de Claude, ponerle un límite de gasto mensual y copiar `.env.example` a `.env`
 - [ ] Levantar la API con `uv run uvicorn cobros_assistant.main:app --reload` y probar `/classify` desde `http://localhost:8000/docs`
 - [ ] Correr `uv run python evals/run_evals.py` y anotar los dos porcentajes en el README
