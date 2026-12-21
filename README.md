@@ -26,7 +26,7 @@ uv run python evals/run_evals.py   # evals, calls the API
 
 | Week | What I added | Category accuracy | Urgency accuracy | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | FastAPI service, structured output, 20 cases | | | |
+| 1 | FastAPI service, structured output, 30 cases (q28-q30 are deliberately ambiguous), length validation tests | pending | pending | Run `evals/run_evals.py` with your API key to fill in |
 
 ## Study plan
 

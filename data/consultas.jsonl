@@ -18,3 +18,13 @@
 {"id": "q18", "text": "Necesito una factura de las comisiones del mes pasado para mi contador.", "category": "comisiones", "urgency": "baja"}
 {"id": "q19", "text": "Me cobraron dos veces la misma venta a un cliente y me reclama a mí.", "category": "contracargo", "urgency": "alta"}
 {"id": "q20", "text": "hola buenas tardes queria saber si puedo cobrar en cuotas sin interes con el equipo", "category": "otro", "urgency": "baja"}
+{"id": "q21", "text": "Me descontaron un contracargo pero el cliente me dijo que ya lo arreglo con el banco, ¿me devuelven la plata?", "category": "contracargo", "urgency": "media"}
+{"id": "q22", "text": "Hace tres días que no me liquidan nada y tengo que pagar sueldos el viernes.", "category": "liquidacion_demorada", "urgency": "alta"}
+{"id": "q23", "text": "¿Por qué las ventas con crédito en cuotas tardan más en acreditarse que las de débito?", "category": "liquidacion_demorada", "urgency": "baja"}
+{"id": "q24", "text": "Se me cayó el posnet al piso y ahora la pantalla no prende.", "category": "falla_pos", "urgency": "alta"}
+{"id": "q25", "text": "La app me pide actualizar y no me deja cobrar hasta que lo haga, pero la actualización no baja.", "category": "falla_pos", "urgency": "alta"}
+{"id": "q26", "text": "¿Cuánto me cobran por cada venta con tarjeta de crédito en 3 cuotas?", "category": "comisiones", "urgency": "baja"}
+{"id": "q27", "text": "Quiero cambiar el mail con el que entro al panel porque ya no uso esa casilla.", "category": "cuenta", "urgency": "baja"}
+{"id": "q28", "text": "no me anda nada ayuda urgente", "category": "otro", "urgency": "alta"}
+{"id": "q29", "text": "el posnet me cobro dos veces y encima no me llego la plata de ayer", "category": "falla_pos", "urgency": "alta"}
+{"id": "q30", "text": "kiero saber xq me sacaron plata d la liquidasion si yo no pedi nada", "category": "comisiones", "urgency": "media"}

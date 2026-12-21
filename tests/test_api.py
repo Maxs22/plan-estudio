@@ -34,3 +34,13 @@ def test_classify_returns_valid_json() -> None:
 def test_classify_rejects_empty_text() -> None:
     response = client.post("/classify", json={"text": ""})
     assert response.status_code == 422
+
+
+def test_classify_rejects_text_over_2000_chars() -> None:
+    response = client.post("/classify", json={"text": "a" * 2001})
+    assert response.status_code == 422
+
+
+def test_classify_accepts_text_of_exactly_2000_chars() -> None:
+    response = client.post("/classify", json={"text": "a" * 2000})
+    assert response.status_code == 200
